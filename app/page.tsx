@@ -4,7 +4,7 @@ import { useState } from 'react';
 import MockupCard from '../components/MockupCard';
 import { WhatsAppIcon, CalendarChat, Check, MP, Shield, Bell, ListIcon, Dashboard } from '../components/icons';
 
-const PHONE_E164 = process.env.NEXT_PUBLIC_WA_PHONE || '+5492494000000';
+const PHONE_E164 = process.env.NEXT_PUBLIC_WA_PHONE || '+5492235653778';
 const CONTACT_TARGET = process.env.NEXT_PUBLIC_CONTACT_URL || '';
 
 function Badge({ children }: { children: React.ReactNode }) {
